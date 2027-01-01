@@ -1,0 +1,19 @@
+{
+  "name": "skyints-2027-happy-new-year",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "2027 丁未羊年新春互动贺卡 · Vue 3 + Vite · GitHub Pages",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.7"
+  }
+}
