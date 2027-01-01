@@ -19,6 +19,28 @@
   </head>
   <body>
     <div id="app"></div>
+    <script>
+      // 版本切换保护：新版本发布瞬间，缓存的旧 HTML 可能指向已下线的旧资源。
+      // 一旦检测到脚本/样式加载失败，自动带时间戳强刷一次绕过缓存（页面正常启动后清除标记）。
+      ;(function () {
+        var KEY = 'ny2027_reload_once'
+        window.addEventListener(
+          'error',
+          function (e) {
+            var t = e.target
+            if (!t || (t.tagName !== 'SCRIPT' && t.tagName !== 'LINK')) return
+            try {
+              if (sessionStorage.getItem(KEY)) return
+              sessionStorage.setItem(KEY, '1')
+              var u = new URL(location.href)
+              u.searchParams.set('v', String(Date.now()))
+              location.replace(u.toString())
+            } catch (_) {}
+          },
+          true
+        )
+      })()
+    </script>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
