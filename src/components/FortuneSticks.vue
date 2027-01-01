@@ -120,7 +120,7 @@ async function copyFortune() {
 
 .stick {
   position: absolute;
-  bottom: 96px;
+  bottom: 60px;
   width: 15px;
   height: 96px;
   background: #fbf6ea;
@@ -132,6 +132,7 @@ async function copyFortune() {
   place-items: center;
   padding-bottom: 28px;
   transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 1;
 }
 
 .s1 { left: 24px; transform: rotate(-13deg); }
@@ -142,6 +143,8 @@ async function copyFortune() {
 .s3.raised { transform: translateY(-32px); }
 
 .tube-cup {
+  position: relative;
+  z-index: 2;
   width: 106px;
   height: 112px;
   background: var(--ink);
