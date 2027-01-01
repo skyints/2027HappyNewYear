@@ -342,9 +342,17 @@ onBeforeUnmount(() => {
 
 @media (max-width: 600px) {
   .colophon { flex-wrap: wrap; gap: 10px; }
-  .tool-btn { font-size: 10px; letter-spacing: 0; }
+  .topbar-tools { gap: 8px; }
+  .tool-btn { font-size: 11px; letter-spacing: 0; }
+  .music-control { gap: 6px; }
+  .tool-btn.track { padding-left: 6px; }
+  .music-menu { right: -60px; }
+}
+
+@media (max-width: 360px) {
+  .topbar-tools { gap: 6px; }
+  .tool-btn { font-size: 10px; }
   .music-control { gap: 4px; }
   .tool-btn.track { padding-left: 4px; }
-  .music-menu { right: -60px; }
 }
 </style>

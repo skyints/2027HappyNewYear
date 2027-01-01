@@ -28,7 +28,13 @@ function go(id) {
           <span class="accent-rule" aria-hidden="true"></span>
           <p class="hero-year">2027</p>
         </div>
-        <p class="hero-date mono">2027.02.06 &nbsp;/&nbsp; 农历正月初一 &nbsp;/&nbsp; 丁未羊年</p>
+        <p class="hero-date mono">
+          <span class="date-seg">2027.02.06</span>
+          <span class="date-sep" aria-hidden="true">/</span>
+          <span class="date-seg">农历正月初一</span>
+          <span class="date-sep" aria-hidden="true">/</span>
+          <span class="date-seg">丁未羊年</span>
+        </p>
         <p class="hero-copy">
           把想说的话，写进这一年的第一张纸里。<br />
           点一朵烟花，或留下一句心愿。
@@ -185,8 +191,22 @@ function go(id) {
 }
 
 .hero-date {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: flex-end;
   margin: 26px 0 0;
   color: var(--ink-soft);
+}
+
+.date-seg,
+.date-sep {
+  white-space: nowrap;
+}
+
+.date-sep {
+  margin: 0 10px;
+  color: var(--ink-faint);
 }
 
 .hero-copy {
@@ -204,60 +224,78 @@ function go(id) {
 }
 
 @media (max-width: 860px) {
+  .hero {
+    min-height: calc(100svh - 58px);
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+
+  .hero-top {
+    padding-bottom: 12px;
+  }
+
+  .hero-foot {
+    padding-top: 12px;
+  }
+
   .hero-top .mono,
   .hero-foot .mono {
     white-space: nowrap;
-    font-size: clamp(10px, 3.85vw, 15px);
+    font-size: clamp(11px, 4vw, 15px);
     letter-spacing: 0.06em;
   }
 
   .hero-grid {
     grid-template-columns: 1fr;
-    gap: 42px;
-    padding: 44px 0;
+    gap: 28px;
+    padding: 22px 0;
   }
 
   .hero-left {
-    grid-template-columns: auto 1fr;
-    grid-template-areas:
-      'kicker title'
-      'couplet couplet';
-    align-items: start;
-    column-gap: 20px;
-    row-gap: 16px;
-    justify-content: stretch;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
   }
 
   .hero-kicker {
-    writing-mode: vertical-rl;
-    letter-spacing: 0.24em;
+    order: 1;
+    font-size: 13.5px;
+    letter-spacing: 0.26em;
+  }
+
+  .title-wrap {
+    order: 2;
+    display: flex;
+    align-items: flex-end;
+    align-self: flex-start;
+    gap: 12px;
   }
 
   .hero-title {
     writing-mode: horizontal-tb;
     max-height: none;
-    font-size: clamp(44px, 12vw, 72px);
+    font-size: clamp(44px, 11.5vw, 88px);
     letter-spacing: 0.12em;
-    margin-left: 0;
-  }
-
-  .title-wrap {
-    justify-self: end;
-  }
-
-  .hero-vertical {
-    writing-mode: horizontal-tb;
-    text-orientation: mixed;
-    white-space: normal;
-    justify-self: start;
-    align-self: start;
-    font-size: clamp(11px, 3.2vw, 13.5px);
-    letter-spacing: 0.1em;
   }
 
   .hero-seal {
-    right: -2px;
-    bottom: -34px;
+    position: static;
+    width: 40px;
+    height: 40px;
+    font-size: 23px;
+    margin-bottom: 2px;
+  }
+
+  .hero-vertical {
+    order: 3;
+    align-self: flex-start;
+    writing-mode: horizontal-tb;
+    text-orientation: mixed;
+    white-space: nowrap;
+    font-size: clamp(12px, 3.3vw, 15px);
+    letter-spacing: 0.12em;
+    line-height: 1.6;
   }
 
   .hero-right {
@@ -274,7 +312,25 @@ function go(id) {
   }
 
   .hero-year {
-    font-size: clamp(104px, 29vw, 210px);
+    font-size: clamp(96px, 30vw, 260px);
+  }
+
+  .hero-date {
+    justify-content: flex-start;
+    margin-top: 18px;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+  }
+
+  .date-sep {
+    margin: 0 7px;
+  }
+
+  .hero-copy {
+    margin: 16px 0 24px;
+    font-size: 15px;
+    line-height: 1.9;
+    letter-spacing: 0.02em;
   }
 
   .hero-actions {
