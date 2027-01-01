@@ -10,6 +10,7 @@ const currentTrack = ref(null)
 let musicEl = null
 let objectUrl = ''
 let ctx = null
+let playSeq = 0
 let noise = null
 let analyser = null
 let freqData = null
@@ -311,13 +312,16 @@ function getMusicEl() {
 
 async function playCurrent() {
   const el = getMusicEl()
+  const seq = ++playSeq
   if (!el.getAttribute('src') && currentTrack.value?.file) {
     el.src = new URL(`./audio/${encodeURIComponent(currentTrack.value.file)}`, document.baseURI).href
   }
+  // play() 必须在点击调用栈内同步触发（移动端自动播放策略要求），
+  // 音频上下文与节拍分析器只做同步准备，resume 不阻塞播放。
   const c = ensureContext()
   if (c && c.state === 'suspended') {
     try {
-      await c.resume()
+      c.resume().catch(() => {})
     } catch (_) {
       // 忽略，回退到原生播放
     }
@@ -325,15 +329,18 @@ async function playCurrent() {
   attachAnalyser()
   musicLoading.value = true
   try {
-    await Promise.race([
-      el.play(),
-      new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 6000))
-    ])
+    // 不再用固定超时判失败：大文件在慢网络下缓冲可能超过 10 秒，
+    // play() 会在真正起播时 resolve，缓冲中的「载入中」状态由 waiting/playing 事件维护。
+    await el.play()
+    if (seq !== playSeq) return false
     musicOn.value = true
     musicLoading.value = false
+    return true
   } catch (_) {
+    if (seq !== playSeq) return false
     musicOn.value = false
     musicLoading.value = false
+    return false
   }
 }
 
@@ -398,12 +405,20 @@ async function toggleMusic() {
     await detectBuiltInTracks()
     if (!currentTrack.value) return pickMusicFile()
   }
+  // 载入中点按 = 取消本次播放
+  if (musicLoading.value) {
+    playSeq += 1
+    el.pause()
+    musicLoading.value = false
+    musicOn.value = false
+    return true
+  }
   if (musicOn.value) {
     el.pause()
     musicOn.value = false
-  } else {
-    await playCurrent()
+    return true
   }
+  return playCurrent()
 }
 
 function stopAll() {

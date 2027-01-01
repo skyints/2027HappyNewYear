@@ -48,18 +48,21 @@ async function onMusicToggle() {
       return
     }
   }
-  await toggleMusic()
+  const ok = await toggleMusic()
+  if (ok === false) showToast('音乐播放失败，请再点一次重试')
 }
 
 async function chooseTrack(track) {
   menuOpen.value = false
-  await selectTrack(track)
-  showToast(`正在播放 · ${track.title}`)
+  showToast(`正在载入 · ${track.title}`)
+  const ok = await selectTrack(track)
+  if (ok === false) showToast('音乐播放失败，请再点一次重试')
 }
 
 async function chooseLocal() {
   menuOpen.value = false
-  await pickMusicFile()
+  const ok = await pickMusicFile()
+  if (ok === false) showToast('音乐播放失败，请再点一次重试')
 }
 
 let sfxExplained = false
