@@ -77,7 +77,7 @@ async function copyFortune() {
 .mono,
 .col-label {
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.1em;
   color: var(--ink-faint);
 }
@@ -125,7 +125,7 @@ async function copyFortune() {
   height: 96px;
   background: #fbf6ea;
   border: 1px solid var(--ink);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--vermilion);
   display: grid;
@@ -155,7 +155,7 @@ async function copyFortune() {
 
 .tube-cup span {
   writing-mode: vertical-rl;
-  font-size: 15px;
+  font-size: 17px;
   letter-spacing: 0.25em;
   color: var(--paper);
 }
@@ -179,7 +179,7 @@ async function copyFortune() {
 }
 
 .slip-rank {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: 0.2em;
   color: var(--vermilion);
@@ -187,7 +187,7 @@ async function copyFortune() {
 
 .slip-text {
   margin: 0 0 14px;
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 500;
   line-height: 1.9;
   letter-spacing: 0.04em;
@@ -197,14 +197,14 @@ async function copyFortune() {
 .slip-advice {
   margin: 0 0 18px;
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.06em;
   color: var(--ink-faint);
 }
 
 .slip-empty {
   margin: auto 0;
-  font-size: 14px;
+  font-size: 16px;
   letter-spacing: 0.12em;
   color: var(--ink-faint);
 }

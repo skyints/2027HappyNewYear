@@ -49,7 +49,7 @@ function open() {
 <style scoped>
 .mono {
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.1em;
   color: var(--ink-faint);
 }
@@ -98,7 +98,7 @@ function open() {
   border: 1px solid var(--gold);
   display: grid;
   place-items: center;
-  font-size: 56px;
+  font-size: 64px;
   font-weight: 900;
   color: var(--vermilion);
   transform: translateY(0);
@@ -129,7 +129,7 @@ function open() {
 
 .packet-text {
   margin-top: 44px;
-  font-size: 20px;
+  font-size: 24px;
   font-weight: 700;
   letter-spacing: 0.32em;
   color: #fff6e8;
@@ -163,7 +163,7 @@ function open() {
   background: #fbf6ea;
   color: var(--vermilion);
   border: 1px solid var(--ink);
-  font-size: 21px;
+  font-size: 25px;
   font-weight: 900;
   transition: opacity 0.25s, transform 0.35s;
   z-index: 5;
@@ -190,14 +190,14 @@ function open() {
 .result-amount span {
   font-family: var(--display);
   font-weight: 800;
-  font-size: 56px;
+  font-size: 64px;
   line-height: 1;
   color: var(--vermilion);
 }
 
 .result-amount small {
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.1em;
   color: var(--ink-faint);
 }
@@ -206,7 +206,7 @@ function open() {
   margin-left: 6px;
   padding: 3px 8px;
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.12em;
   color: #fff6e8;
@@ -216,14 +216,14 @@ function open() {
 
 .result-blessing {
   margin: 0 0 16px;
-  font-size: 14px;
+  font-size: 16px;
   letter-spacing: 0.1em;
   color: var(--ink-soft);
 }
 
 .packet-hint {
   margin: 34px 0 0;
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.14em;
   color: var(--ink-faint);
 }

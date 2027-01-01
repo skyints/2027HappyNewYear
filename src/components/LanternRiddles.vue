@@ -140,7 +140,7 @@ onMounted(newRound)
 <style scoped>
 .mono {
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.1em;
   color: var(--ink-faint);
 }
@@ -158,7 +158,7 @@ onMounted(newRound)
 
 .riddle-q {
   margin: 0 0 22px;
-  font-size: clamp(26px, 3.4vw, 42px);
+  font-size: clamp(30px, 3.8vw, 48px);
   font-weight: 700;
   line-height: 1.55;
   letter-spacing: 0.06em;
@@ -201,7 +201,7 @@ onMounted(newRound)
 }
 
 .opt-text {
-  font-size: 16px;
+  font-size: 18px;
   letter-spacing: 0.08em;
 }
 
@@ -234,7 +234,7 @@ onMounted(newRound)
 
 .riddle-note {
   margin: 20px 0 0;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.8;
   letter-spacing: 0.05em;
   color: var(--ink-soft);
@@ -263,7 +263,7 @@ onMounted(newRound)
 .settle-title {
   margin: 0 0 16px;
   font-family: var(--serif);
-  font-size: clamp(34px, 5vw, 56px);
+  font-size: clamp(40px, 5.6vw, 64px);
   font-weight: 800;
   letter-spacing: 0.14em;
   color: var(--vermilion);
@@ -271,7 +271,7 @@ onMounted(newRound)
 
 .settle-verdict {
   margin: 0 0 30px;
-  font-size: 14px;
+  font-size: 16px;
   letter-spacing: 0.08em;
   color: var(--ink-soft);
 }

@@ -115,7 +115,7 @@ onBeforeUnmount(() => {
 
 .countdown-note {
   margin: 0 0 28px;
-  font-size: 14px;
+  font-size: 16px;
   letter-spacing: 0.2em;
   color: var(--ink-soft);
 }
@@ -135,7 +135,7 @@ onBeforeUnmount(() => {
 .counter-num {
   font-family: var(--display);
   font-weight: 800;
-  font-size: clamp(54px, 9vw, 128px);
+  font-size: clamp(64px, 10vw, 140px);
   line-height: 0.95;
   letter-spacing: -0.04em;
   font-variant-numeric: tabular-nums;
@@ -144,7 +144,7 @@ onBeforeUnmount(() => {
 .counter-unit {
   margin-top: 12px;
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.1em;
   color: var(--ink-faint);
 }
@@ -173,7 +173,7 @@ onBeforeUnmount(() => {
 .track-note {
   margin: 10px 0 0;
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 13px;
   color: var(--ink-faint);
 }
 

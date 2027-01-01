@@ -77,14 +77,14 @@ defineExpose({ celebrate })
 
 .mono {
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.08em;
   color: rgba(239, 233, 220, 0.52);
 }
 
 .night-quote {
   margin: 0;
-  font-size: 14px;
+  font-size: 16px;
   letter-spacing: 0.2em;
   color: rgba(239, 233, 220, 0.78);
 }
@@ -97,7 +97,7 @@ defineExpose({ celebrate })
   background: transparent;
   color: #efe9dc;
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.08em;
   transition: color 0.2s, border-color 0.2s;
 }

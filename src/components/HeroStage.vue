@@ -50,7 +50,7 @@ function go(id) {
 <style scoped>
 .mono {
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 15px;
   letter-spacing: 0.08em;
   color: var(--ink-faint);
 }
@@ -100,7 +100,7 @@ function go(id) {
 
 .hero-kicker {
   margin: 0;
-  font-size: 13px;
+  font-size: 15px;
   letter-spacing: 0.28em;
   color: var(--ink-soft);
 }
@@ -112,27 +112,28 @@ function go(id) {
 
 .hero-title {
   margin: 0;
-  font-size: clamp(48px, 6.2vw, 88px);
+  font-size: clamp(56px, 7vw, 100px);
   font-weight: 900;
   line-height: 1.08;
   letter-spacing: 0.06em;
   writing-mode: vertical-rl;
   text-orientation: upright;
-  max-height: 420px;
+  white-space: nowrap;
+  max-height: none;
 }
 
 .hero-seal {
   position: absolute;
   right: -26px;
   bottom: 8px;
-  width: 40px;
-  height: 40px;
-  font-size: 20px;
+  width: 44px;
+  height: 44px;
+  font-size: 26px;
 }
 
 .hero-vertical {
   margin: 0;
-  font-size: 12px;
+  font-size: 17px;
   letter-spacing: 0.18em;
   color: var(--ink-faint);
   writing-mode: vertical-rl;
@@ -167,7 +168,7 @@ function go(id) {
   margin: 0;
   font-family: var(--display);
   font-weight: 800;
-  font-size: clamp(112px, 19vw, 286px);
+  font-size: clamp(128px, 21vw, 320px);
   line-height: 0.84;
   letter-spacing: -0.055em;
   color: var(--ink);
@@ -180,7 +181,7 @@ function go(id) {
 
 .hero-copy {
   margin: 22px 0 30px;
-  font-size: 14px;
+  font-size: 17px;
   line-height: 2.1;
   letter-spacing: 0.08em;
   color: var(--ink-soft);
@@ -214,7 +215,7 @@ function go(id) {
   .hero-title {
     writing-mode: horizontal-tb;
     max-height: none;
-    font-size: clamp(40px, 11vw, 64px);
+    font-size: clamp(44px, 12vw, 72px);
     letter-spacing: 0.12em;
     margin-left: auto;
   }
@@ -242,7 +243,7 @@ function go(id) {
   }
 
   .hero-year {
-    font-size: clamp(96px, 27vw, 190px);
+    font-size: clamp(104px, 29vw, 210px);
   }
 
   .hero-actions {

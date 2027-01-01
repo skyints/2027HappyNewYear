@@ -153,7 +153,7 @@ onMounted(() => {
   border: none;
   border-bottom: 1px solid var(--line);
   background: none;
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.1em;
   color: var(--ink-soft);
 }
@@ -173,7 +173,7 @@ onMounted(() => {
 
 .mono {
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.06em;
   color: var(--ink-faint);
 }
@@ -197,7 +197,7 @@ onMounted(() => {
 .card-top .seal {
   width: 36px;
   height: 36px;
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .card-year {
@@ -205,7 +205,7 @@ onMounted(() => {
   text-align: right;
   font-family: var(--display);
   font-weight: 800;
-  font-size: clamp(72px, 10vw, 128px);
+  font-size: clamp(80px, 11vw, 140px);
   line-height: 0.9;
   letter-spacing: -0.05em;
   color: var(--vermilion);
@@ -213,7 +213,7 @@ onMounted(() => {
 
 .card-title {
   margin: 12px 0 26px;
-  font-size: clamp(22px, 2.8vw, 32px);
+  font-size: clamp(26px, 3.2vw, 38px);
   font-weight: 900;
   letter-spacing: 0.28em;
 }
@@ -229,7 +229,7 @@ onMounted(() => {
 
 .card-to {
   margin: 0 0 14px;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 700;
   color: var(--vermilion);
 }
@@ -237,7 +237,7 @@ onMounted(() => {
 .card-message {
   margin: 0;
   flex: 1;
-  font-size: 15px;
+  font-size: 17px;
   line-height: 2;
   letter-spacing: 0.04em;
   white-space: pre-wrap;
@@ -247,7 +247,7 @@ onMounted(() => {
 .card-from {
   margin: 16px 0 0;
   text-align: right;
-  font-size: 13px;
+  font-size: 15px;
   color: var(--ink-soft);
 }
 
@@ -256,7 +256,7 @@ onMounted(() => {
   justify-content: space-between;
   align-items: center;
   margin-top: 16px;
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.14em;
   color: var(--ink-faint);
 }
@@ -264,7 +264,7 @@ onMounted(() => {
 .preview-note {
   margin: 14px 0 0;
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.06em;
   color: var(--ink-faint);
 }

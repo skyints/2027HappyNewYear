@@ -33,7 +33,8 @@ export const FIREWORK_SOUND_OFFSETS = {
 
 export const TRACKS = [
   { id: 'gongxi', title: '恭喜发财', artist: '刘德华', file: '刘德华-恭喜发财.mp3' },
-  { id: 'haoyun', title: '好运来', artist: '祖海', file: '祖海-好运来.mp3' }
+  { id: 'haoyun', title: '好运来', artist: '祖海', file: '祖海-好运来.mp3' },
+  { id: 'superstar', title: 'Super Star', artist: 'S.H.E', file: 'S.H.E-super star (Live).mp3' }
 ]
 
 export const SPRING_FESTIVAL = new Date(2027, 1, 6, 0, 0, 0) // 2027-02-06 丁未羊年正月初一

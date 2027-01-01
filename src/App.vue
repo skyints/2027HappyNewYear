@@ -228,7 +228,7 @@ onBeforeUnmount(() => {
   border: none;
   background: none;
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.06em;
   color: var(--ink-soft);
   white-space: nowrap;
@@ -246,6 +246,7 @@ onBeforeUnmount(() => {
 .tool-btn.track {
   padding-left: 12px;
   border-left: 1px solid var(--line);
+  text-transform: none;
 }
 
 .music-menu {
@@ -265,7 +266,7 @@ onBeforeUnmount(() => {
   padding: 0 6px 8px;
   border-bottom: 1px solid var(--line);
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.12em;
   color: var(--ink-faint);
 }
@@ -279,8 +280,9 @@ onBeforeUnmount(() => {
   border: none;
   background: transparent;
   text-align: left;
+  text-transform: none;
   font-family: var(--serif);
-  font-size: 13px;
+  font-size: 15px;
   letter-spacing: 0.04em;
   transition: color 0.2s, background 0.2s;
 }
@@ -293,7 +295,7 @@ onBeforeUnmount(() => {
 
 .menu-num {
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   color: var(--ink-faint);
 }
 
@@ -302,7 +304,7 @@ onBeforeUnmount(() => {
 }
 
 .menu-artist {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--ink-faint);
 }
 
@@ -310,7 +312,7 @@ onBeforeUnmount(() => {
   margin-top: 6px;
   padding-top: 10px;
   border-top: 1px solid var(--line);
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .colophon {
@@ -322,7 +324,7 @@ onBeforeUnmount(() => {
   padding-bottom: 48px;
   border-top: 1px solid var(--line-strong);
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.08em;
   color: var(--ink-faint);
 }
@@ -337,6 +339,8 @@ onBeforeUnmount(() => {
 
 @media (max-width: 600px) {
   .colophon { flex-wrap: wrap; gap: 10px; }
+  .music-control { gap: 4px; }
+  .tool-btn.track { padding-left: 4px; }
   .music-menu { right: -60px; }
 }
 </style>

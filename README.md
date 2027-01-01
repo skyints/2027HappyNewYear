@@ -19,7 +19,7 @@
 
 ### 音乐、音效与烟花
 
-- **新春音乐**：自动检测 `public/audio/` 下的 `刘德华-恭喜发财.mp3` 与 `祖海-好运来.mp3`，在顶栏「曲目」菜单中切换；音频按需加载（`preload="none"`），不会拖慢首屏。也可以临时选择本机其他音频，仅在本地播放、不上传。请自行确保音源授权，详见 `public/audio/README.txt`。
+- **新春音乐**：自动检测 `public/audio/` 下的 `刘德华-恭喜发财.mp3`、`祖海-好运来.mp3` 与 `S.H.E-super star (Live).mp3`，在顶栏「曲目」菜单中切换；音频按需加载（`preload="none"`），不会拖慢首屏。也可以临时选择本机其他音频，仅在本地播放、不上传。请自行确保音源授权，详见 `public/audio/README.txt`。
 - **音效**：烟花爆裂优先使用 `public/fireworks/` 下的 4 个实录音源（按礼花形态匹配，带声像定位与限流），文件缺失时回退 Web Audio 合成音；升空呼啸、开红包、摇福签等为合成拟声。默认关闭，顶栏可独立开启。
 - **烟花**：垂柳、菊花、牡丹、银闪与二次分裂五种形态，带锥形尾迹、余烟和错落编排；音乐播放时会随低频节拍点缀，点按夜空任意处可单独发射。
 
@@ -121,7 +121,7 @@ create policy "wishes_insert" on wishes for insert
 | --- | --- | --- |
 | 违禁词库 `public/lexicon/sensitive-lexicon.txt` | [konsheng/Sensitive-lexicon](https://github.com/konsheng/Sensitive-lexicon) | MIT License，已注明出处 |
 | 烟花音效 `public/fireworks/*.mp3` | Freesound 社区（文件名含编号与作者） | 遵循 Freesound 各素材许可（CC 系列为主），文件名保留作者署名，仅供学习交流使用 |
-| 音乐 `public/audio/刘德华-恭喜发财.mp3`、`祖海-好运来.mp3` | 正式出版歌曲 | 版权归权利人所有，仅供站内演示与个人非商业使用，请勿另行分发或商用 |
+| 音乐 `public/audio/刘德华-恭喜发财.mp3`、`祖海-好运来.mp3`、`S.H.E-super star (Live).mp3` | 正式出版歌曲 | 版权归权利人所有，仅供站内演示与个人非商业使用，请勿另行分发或商用 |
 | 字体 | Google Fonts（Bodoni Moda / IBM Plex Mono / Noto Serif SC） | OFL 开源许可 |
 
 - 本站代码以 MIT License 提供（见 `LICENSE`）。

@@ -30,6 +30,8 @@ body {
   color: var(--ink);
   background: var(--paper);
   font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.75;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
@@ -81,7 +83,7 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  padding: 14px var(--gutter);
+  padding: 16px var(--gutter);
   background: rgba(243, 238, 227, 0.92);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
@@ -97,25 +99,25 @@ a {
 .topbar-mark .year {
   font-family: var(--display);
   font-weight: 800;
-  font-size: 19px;
+  font-size: 22px;
   letter-spacing: -0.02em;
 }
 
 .topbar-mark .cn {
-  font-size: 13px;
-  letter-spacing: 0.22em;
+  font-size: 15px;
+  letter-spacing: 0.2em;
 }
 
 .topbar-nav {
   display: flex;
-  gap: 26px;
+  gap: 30px;
 }
 
 .topbar-nav a,
 .topbar-tools button {
   font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: 0.06em;
+  font-size: 13px;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--ink-soft);
   transition: color 0.2s;
@@ -146,30 +148,31 @@ a {
 .section-bar {
   display: flex;
   align-items: baseline;
-  gap: 20px;
-  padding-bottom: 16px;
+  gap: 24px;
+  padding-bottom: 20px;
   border-bottom: 1px solid var(--line-strong);
-  margin-bottom: clamp(32px, 5vw, 64px);
+  margin-bottom: clamp(40px, 5.5vw, 72px);
 }
 
 .section-index {
   font-family: var(--mono);
-  font-size: 12px;
+  font-size: 14px;
   color: var(--vermilion);
   letter-spacing: 0.08em;
 }
 
 .section-name {
   margin: 0;
-  font-size: clamp(18px, 2.2vw, 24px);
+  font-size: clamp(24px, 2.8vw, 34px);
   font-weight: 700;
-  letter-spacing: 0.18em;
+  line-height: 1.3;
+  letter-spacing: 0.16em;
 }
 
 .section-note {
   margin-left: auto;
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 13px;
   color: var(--ink-faint);
   letter-spacing: 0.04em;
 }
@@ -185,13 +188,13 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  padding: 11px 22px;
+  padding: 13px 26px;
   border: 1px solid var(--ink);
   border-radius: 0;
   background: transparent;
   font-family: var(--serif);
-  font-size: 13px;
-  letter-spacing: 0.14em;
+  font-size: 15px;
+  letter-spacing: 0.12em;
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 
@@ -217,8 +220,8 @@ a {
   border-bottom: 1px solid var(--line-strong);
   background: transparent;
   font-family: var(--mono);
-  font-size: 12px;
-  letter-spacing: 0.08em;
+  font-size: 14px;
+  letter-spacing: 0.06em;
   transition: color 0.2s, border-color 0.2s;
 }
 
@@ -231,12 +234,12 @@ a {
 .line-input,
 .line-textarea {
   width: 100%;
-  padding: 10px 0;
+  padding: 12px 0;
   border: none;
   border-bottom: 1px solid var(--line-strong);
   border-radius: 0;
   background: transparent;
-  font-size: 15px;
+  font-size: 18px;
   line-height: 1.8;
   transition: border-color 0.2s;
 }
@@ -261,8 +264,8 @@ a {
   display: block;
   margin-bottom: 6px;
   font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: 0.12em;
+  font-size: 13px;
+  letter-spacing: 0.1em;
   color: var(--ink-faint);
 }
 
@@ -270,13 +273,13 @@ a {
 .seal {
   display: inline-grid;
   place-items: center;
-  width: 46px;
-  height: 46px;
+  width: 54px;
+  height: 54px;
   background: var(--vermilion);
   color: #fff6e8;
   font-family: var(--serif);
   font-weight: 900;
-  font-size: 21px;
+  font-size: 25px;
   line-height: 1;
   letter-spacing: 0;
   transform: rotate(-4deg);
@@ -289,11 +292,11 @@ a {
   left: var(--gutter);
   bottom: 28px;
   z-index: 70;
-  padding: 10px 18px;
+  padding: 12px 22px;
   background: var(--ink);
   color: var(--paper);
   font-family: var(--mono);
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.06em;
   opacity: 0;
   transform: translateY(10px);
@@ -312,11 +315,12 @@ a {
 }
 
 @media (max-width: 600px) {
-  .topbar { padding: 12px var(--gutter); gap: 10px; }
-  .topbar-tools { gap: 10px; }
-  .topbar-tools button { font-size: 10px; }
+  .topbar { padding: 12px var(--gutter); gap: 6px; }
+  .topbar-tools { gap: 6px; }
+  .topbar-tools button { font-size: 10px; letter-spacing: 0; }
+  .topbar-mark .year { font-size: 19px; }
   .topbar-mark .cn { display: none; }
-  .toast { right: var(--gutter); bottom: 18px; }
+  .toast { right: var(--gutter); bottom: 18px; max-width: calc(100vw - 2 * var(--gutter)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
