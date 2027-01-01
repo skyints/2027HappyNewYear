@@ -16,11 +16,11 @@ function go(id) {
     <div class="hero-grid">
       <div class="hero-left">
         <p class="hero-kicker">旧年翻篇，新年落笔</p>
+        <p class="hero-vertical">骏马踏云辞旧岁 · 吉羊衔福贺新春</p>
         <div class="title-wrap">
           <h1 class="hero-title">新年快乐</h1>
           <span class="seal hero-seal" aria-hidden="true">羊</span>
         </div>
-        <p class="hero-vertical">骏马踏云辞旧岁 · 吉羊衔福贺新春</p>
       </div>
 
       <div class="hero-right">
@@ -93,12 +93,19 @@ function go(id) {
 
 .hero-left {
   position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 28px;
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-areas:
+    'kicker kicker'
+    'couplet title';
+  align-items: center;
+  justify-content: start;
+  column-gap: clamp(20px, 2.6vw, 40px);
+  row-gap: 26px;
 }
 
 .hero-kicker {
+  grid-area: kicker;
   margin: 0;
   font-size: 15px;
   letter-spacing: 0.28em;
@@ -106,6 +113,7 @@ function go(id) {
 }
 
 .title-wrap {
+  grid-area: title;
   position: relative;
   align-self: flex-start;
 }
@@ -132,14 +140,16 @@ function go(id) {
 }
 
 .hero-vertical {
+  grid-area: couplet;
+  align-self: center;
   margin: 0;
-  font-size: 17px;
-  letter-spacing: 0.18em;
-  color: var(--ink-faint);
+  font-size: clamp(13.5px, 1.15vw, 16px);
+  line-height: 1.4;
+  letter-spacing: 0.24em;
+  color: var(--ink-soft);
   writing-mode: vertical-rl;
-  position: absolute;
-  left: -22px;
-  top: 44px;
+  text-orientation: upright;
+  white-space: nowrap;
 }
 
 .hero-right {
@@ -194,6 +204,13 @@ function go(id) {
 }
 
 @media (max-width: 860px) {
+  .hero-top .mono,
+  .hero-foot .mono {
+    white-space: nowrap;
+    font-size: clamp(10px, 3.85vw, 15px);
+    letter-spacing: 0.06em;
+  }
+
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 42px;
@@ -201,10 +218,14 @@ function go(id) {
   }
 
   .hero-left {
-    flex-direction: row;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 20px;
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+      'kicker title'
+      'couplet couplet';
+    align-items: start;
+    column-gap: 20px;
+    row-gap: 16px;
+    justify-content: stretch;
   }
 
   .hero-kicker {
@@ -217,11 +238,21 @@ function go(id) {
     max-height: none;
     font-size: clamp(44px, 12vw, 72px);
     letter-spacing: 0.12em;
-    margin-left: auto;
+    margin-left: 0;
+  }
+
+  .title-wrap {
+    justify-self: end;
   }
 
   .hero-vertical {
-    display: none;
+    writing-mode: horizontal-tb;
+    text-orientation: mixed;
+    white-space: normal;
+    justify-self: start;
+    align-self: start;
+    font-size: clamp(11px, 3.2vw, 13.5px);
+    letter-spacing: 0.1em;
   }
 
   .hero-seal {

@@ -182,6 +182,15 @@ onBeforeUnmount(() => {
     gap: 8px;
   }
 
+  .counter-num {
+    font-size: clamp(38px, 11.5vw, 64px);
+  }
+
+  .counter-unit {
+    font-size: 11px;
+    letter-spacing: 0.06em;
+  }
+
   .counter-cell:first-child {
     flex: 1.4;
   }

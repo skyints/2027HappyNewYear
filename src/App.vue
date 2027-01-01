@@ -342,6 +342,7 @@ onBeforeUnmount(() => {
 
 @media (max-width: 600px) {
   .colophon { flex-wrap: wrap; gap: 10px; }
+  .tool-btn { font-size: 10px; letter-spacing: 0; }
   .music-control { gap: 4px; }
   .tool-btn.track { padding-left: 4px; }
   .music-menu { right: -60px; }
